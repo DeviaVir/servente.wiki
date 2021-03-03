@@ -5,3 +5,4 @@
 * categories for services (labels?)
   * able to show list of services and status
 * auditing capabilities
+* API for everything
